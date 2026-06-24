@@ -8,6 +8,28 @@ it runs on any machine with Python installed) and stores everything in plain
 
 ---
 
+## 📸 Screenshots
+
+### 🔐 Login
+![Login screen](screenshots/login.png)
+
+### 👑 Admin — Overview
+![Admin overview](screenshots/admin-overview.png)
+
+### 🍴 Admin — Menu management
+![Admin meals](screenshots/admin-meals.png)
+
+### 📊 Admin — Reports
+![Admin reports](screenshots/admin-reports.png)
+
+### 🧑 Employee — Customers
+![Employee customers](screenshots/employee-customers.png)
+
+### 💳 Employee — Billing
+![Employee billing](screenshots/employee-billing.png)
+
+---
+
 ## 1. How to run
 
 **Requirements:** Python 3.8 or newer. Tkinter is included with the standard
@@ -162,3 +184,10 @@ collection (`users.json`, `customers.json`, `meals.json`, `orders.json`,
 `bills.json`, `offers.json`, `notifications.json`). Writes are **atomic** (write
 to a temp file, then replace) so the data can never be corrupted by a crash
 mid-save. Delete the `data/` folder to reset the system to a fresh state.
+
+---
+
+## 8. License
+
+This project is released under the **MIT License** — see the [LICENSE](LICENSE)
+file for details. You are free to use, modify and share it.
